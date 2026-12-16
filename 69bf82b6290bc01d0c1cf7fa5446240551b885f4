@@ -33,6 +33,24 @@
       "message": "maybe send to AOSP?",
       "revId": "69bf82b6290bc01d0c1cf7fa5446240551b885f4",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "61bf18d6_369effd9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-16T23:48:44Z",
+      "side": 1,
+      "message": "Uhhh, my Samsung tablet had this issue, but it turned out to be something else. Fixed in the device tree.",
+      "parentUuid": "4651cfd8_473adbe4",
+      "revId": "69bf82b6290bc01d0c1cf7fa5446240551b885f4",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
