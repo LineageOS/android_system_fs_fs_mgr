@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d4d95359_9ab844d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-27T21:26:17Z",
+      "side": 1,
+      "message": "i did multiple back to back otas with 24.2+mtg on msm-6.6",
+      "revId": "431043fbfe0d6390f7cc0ceafbf200a332d9d092",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
